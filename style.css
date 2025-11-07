@@ -1,0 +1,466 @@
+
+body {
+    background-color: rgb(3, 3, 49);
+    height: 100%;
+    margin: 0;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.title {
+    position: relative;
+    z-index: 1;
+    mask-image: linear-gradient(black 80%, transparent);
+    background: linear-gradient(rgba(5, 7, 12, 0.5), rgba(5, 7, 12, 0.5));
+    height: 500px;
+    color: rgb(250, 249, 249);
+    align-items: center;
+    font-size: 350%;
+    font-weight: 700;
+}
+
+
+.title .title-pagina {
+    color:rgb(170, 206, 243);
+    margin: 0px;
+    text-decoration: underline;
+    text-decoration-color: rgb(105, 15, 15);
+}
+
+
+header{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+header .logo {
+    width: 15%;
+    text-align: center;
+}
+
+header .logo img{
+    height: 50px;
+    border-radius: 15px 15px 15px 15px;
+    box-shadow: 0px 0px 10px rgb(7, 241, 241);
+}
+
+
+nav{
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.menu-horizontal{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+.menu-horizontal li {
+    color: rgb(227, 229, 236);
+    display: block;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+.menu-horizontal li a{
+    color: rgb(255, 72, 0);
+}
+
+.menu-horizontal li :hover{
+    cursor: pointer;
+    color: yellow;
+}
+
+.menu-horizontal li a:hover{
+    color: antiquewhite;
+}
+
+
+.menu-vertical{
+    position: absolute;
+    font-size: 15px;
+    list-style: none;
+    display: none;
+    width: 80px;
+    padding-left: 0px;
+    padding-right: 20px;
+    background-color: rgb(22, 21, 21);
+    border-radius: 10px;
+    border: 1px solid red;
+}
+
+.menu-horizontal li:hover .menu-vertical{
+    display: block;
+}
+
+
+header .buscador{
+    display: flex;
+    margin-top: 20px;
+    padding-left: 10%;
+}
+
+
+header .buscador input {
+    height: 38px;
+    width: 100%;
+    border-radius: 50px 0px 0px 50px;
+    border: 1px solid rgb(21, 22, 22);
+}
+
+
+header .buscador button{
+    height: 41px;
+    border-radius: 0px 50px 50px 0px;
+    width: 50%;
+    background-color: rgb(7, 8, 41);
+}
+
+header .buscador button .fa-search{
+    color: rgb(84, 180, 224);
+}
+
+header .buscador button:hover{
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.tituloSecundario {
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+
+.descripcion{
+    font-size: 70%;
+    color: rgb(204, 20, 20);
+}
+
+.ver {
+    background-color: yellowgreen;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px solid red;
+}
+
+.ver:hover{
+    background-color: yellow;
+    cursor: pointer;
+    transform: scale(1.10);
+
+}
+
+.peliculasonline{
+    display: flex;
+}
+
+.peliculasonline .pelis{
+    padding: 50px;
+    color: white;
+    font-size: 40px;
+}
+
+.peliculasonline .ultimas{
+    margin-left: 10%;
+    text-decoration: underline;
+    text-decoration-color: rgb(236, 233, 6);
+    color: white;
+    margin-top: 8%;
+    margin-bottom: 7%;
+
+}
+
+.contenedor0{
+    display: flex;
+    justify-content: space-between;
+}
+
+.contenedor0 .ultimos{
+    width: 280px;
+    padding-right: 16px;
+    padding-left: 16px;
+    margin-bottom: 30px;
+    background-size: cover;
+}
+
+.contenedor0 .ultimos .ultimos-cabecera img{
+    width: 100%;
+    height: 200px;
+    object-fit:cover;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 0px 0px 10px white;
+}
+
+.contenedor0 .ultimos .ultimos-cabecera .boton{
+    background-color: rgb(5, 5, 49);
+    border-color: transparent;
+}
+
+.contenedor0 .ultimos .ultimos-cabecera .boton:hover{
+    cursor: pointer;
+    transform: scale(1.10);
+}
+
+.contenedor0 .ultimos .ultimos-cuerpo-titulo{
+    color: white;
+    font-size: 16px;
+    font-weight: bolder;
+    margin-left: 5px;
+}
+
+
+.cargar{
+    text-align: center;
+}
+
+.cargar .cargar-peli{
+    color: white;
+    border-radius: 10px 10px 10px 10px;
+    background-color: rgb(23, 128, 214);
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.cargar .cargar-peli:hover{
+    cursor: pointer;
+    background-color: black;
+}
+
+.seriesonline{
+    display: flex;
+}
+
+.seriesonline .series{
+    padding: 50px;
+    color: white;
+    font-size: 40px;
+}
+
+.seriesonline .ultimas-series{
+    margin-left: 10%;
+    text-decoration: underline;
+    text-decoration-color: rgb(236, 233, 6);
+    color: white;
+    margin-top: 8%;
+    margin-bottom: 7%;
+}
+
+.contenedorseries {
+    display: flex;
+    justify-content: space-between;
+}
+
+.contenedorseries .parteseries{
+    width: 280px;
+    padding-right: 16px;
+    padding-left: 16px;
+    margin-bottom: 30px;
+}
+
+.contenedorseries .parteseries .parteseries-cabecera img{
+    width: 100%;
+    height: 200px;
+    object-fit:cover;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 0px 0px 10px red;
+}
+
+
+.contenedorseries .parteseries .parteseries-cabecera .boton{
+    background-color: rgb(5, 5, 49);
+    border-color: transparent;
+}
+
+.contenedorseries .parteseries .parteseries-cabecera .boton:hover{
+    cursor: pointer;
+    transform: scale(1.10);
+}
+
+
+.contenedorseries .parteseries .parteseries-cuerpo-titulo{
+    color: white;
+    font-size: 16px;
+    font-weight: bolder;
+    margin-left: 5px;
+}
+
+.banner{
+    background-color: rgb(235, 202, 202);
+    margin-left: 15%;
+    margin-right: 55%;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.banner .mas-banner{
+    font-size: 20px;
+    color: red;
+    text-decoration: none;
+}
+
+.banner .mas-banner:hover{
+    cursor: pointer;
+    background-color: black;
+    border-radius: 5px;
+}
+
+.preguntas0 .preguntas-frecuentes{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(156, 194, 228);
+}
+
+.preguntas{
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+
+
+.preguntas .preguntasfrecuentesvarias{
+    margin-left: 30%;
+    color: azure;
+    font-size: 25px;
+    background-color: rgb(60, 60, 206);
+    margin-right: 300px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.preguntas .preguntasfrecuentesvariasdescripcion{
+    color: aliceblue;
+    margin-left: 30%;
+    margin-right: 300px;
+    background-color: rgb(3, 28, 51);
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+}
+
+.preguntasfrecuentesvariasdescripcion {
+    display: none;
+}
+
+.displayNone {
+    display: block; 
+}
+
+.preguntas .preguntasfrecuentesvarias:hover{
+    cursor: pointer;
+    background-color: rgb(3, 3, 3);
+}
+
+
+footer{
+    display: flex;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+footer .logo img{
+    height: 80px;
+    border-radius: 15px 15px 15px 15px;
+    box-shadow: 0px 0px 10px rgb(241, 7, 7);
+}
+
+footer .title-pagina{
+    margin-left: 50px;
+    color:rgb(164, 167, 170);
+    font-weight: 700;
+    margin-left: 25px;
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+footer nav ul .terminos a{
+    color: white;
+    padding-right: 490px;
+}
+
+
+footer nav ul .logitos{
+    display: flex;
+    align-items: end;
+}
+
+footer nav ul .logitos a{
+    color: aliceblue;
+    font-size: 50px;
+}
+
+
+footer nav .logitos .fa-twitter{
+    margin-left: 20px;
+
+}
+
+.derechos-reservado{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.derechos-reservado .derechos{
+    color: white;
+}
+
+.icon-menu {
+    margin-top: 25px;
+    font-size: 40px;
+    display: none;
+}
+
+@media screen and (max-width: 940px) {
+
+    header{
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .logo{
+        display: none;
+    }
+
+    .menu-responsive {
+        display: none;
+        position: absolute;
+        width: 100%;
+        top: 57px;
+        left: 0;
+    }
+    
+    .menu-responsive.mostrar {
+        display: block;
+    }
+
+    .menu-horizontal {
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .icon-menu{
+        display: block;
+    }
+
+    .ultimas{
+        display: none;
+    }
+
+    .ultimas-series{
+        display: none;
+    }
+}
